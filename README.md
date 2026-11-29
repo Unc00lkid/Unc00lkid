@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0d0d0d&text=UNC00LKID&fontColor=ffffff&fontSize=70&fontAlignY=45&desc=INDEPENDENT%20DEVELOPER&descAlignY=68&descSize=14&stroke=ffffff&strokeWidth=1" width="100%" />
 
-<br/>
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1000&color=999999&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Exploring+the+world+of+Linux.;Turning+ideas+into+software.;Always+experimenting.)](https://git.io/typing-svg)
 
 </div>
@@ -16,58 +14,60 @@
 
 </div>
 
-I'm **Jason**, known online as **Unc00lkid**.
+I'm **Jason**, also known as **Unc00lkid**.
 
-An independent developer fascinated by software, Linux, and the freedom of building things from scratch.
+Interested in technology, software development, and the creative freedom of building things.
 
-I prefer experimenting over following templates, learning by doing, and turning ideas into real projects.
+I enjoy exploring new technologies, experimenting with ideas, and learning something new with every project.
 
-```text
-LOCATION    / DIGITAL SPACE
-FOCUS       / SOFTWARE & OPEN SOURCE
-CURRENT     / GODMODE
-MINDSET     / BUILD · BREAK · IMPROVE
-```
+I don't follow a fixed path — I build, explore, and improve.
 
 ---
 
 <div align="center">
 
-### `02` — SELECTED WORK
-
-</div>
-
-<table>
-<tr>
-<td width="100%">
-
-### GODMODE
-
-**Linux System Management Utility**
-
-A personal project focused on bringing useful Linux system management tools into one place.
-
-[![Repository](https://img.shields.io/badge/VIEW%20PROJECT-ffffff?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/Unc00lkid/Godmode)
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-### `03` — TECHNOLOGIES & ENVIRONMENT
+### `02` — FIND ME ELSEWHERE
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=linux,arch,python,bash,git,github,vscode&theme=dark" />
+<a href="https://t.me/meitler">
+  <img src="https://img.shields.io/badge/TELEGRAM-0d0d0d?style=for-the-badge&logo=telegram&logoColor=ffffff" />
+</a>
+<a href="https://github.com/Unc00lkid">
+  <img src="https://img.shields.io/badge/GITHUB-0d0d0d?style=for-the-badge&logo=github&logoColor=ffffff" />
+</a>
 
 <br/><br/>
 
-`ARCH LINUX` &nbsp; `HYPRLAND` &nbsp; `GIT` &nbsp; `OPEN SOURCE`
+<sub>Feel free to reach out.</sub>
 
 </div>
+
+---
+
+<div align="center">
+
+### `03` — TOOLKIT
+
+</div>
+
+**PROGRAMMING LANGUAGES**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,html,css,js,lua,bash&theme=dark" />
+</p>
+
+**CODE EDITORS**
+
+<p>
+<img src="https://skillicons.dev/icons?i=zed,neovim&theme=dark" />
+</p>
+
+**OPERATING SYSTEMS**
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,arch,fedora&theme=dark" />
+</p>
 
 ---
 
@@ -90,7 +90,7 @@ A personal project focused on bringing useful Linux system management tools into
 
 <br/>
 
-**THANK YOU FOR STOPPING BY.**
+**LESS TALKING. MORE BUILDING.**
 
 <sub>JASON / UNC00LKID · 2026</sub>
 
