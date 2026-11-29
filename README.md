@@ -1,68 +1,68 @@
- <div align="center">
-
+<div align="center">
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0d0d0d&text=UNC00LKID&fontColor=ffffff&fontSize=70&fontAlignY=45&desc=INDEPENDENT%20DEVELOPER&descAlignY=68&descSize=14&stroke=ffffff&strokeWidth=1" width="100%" />
+</div>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1000&color=999999&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Exploring+the+world+of+Linux.;Turning+ideas+into+software.;Always+experimenting.)](https://git.io/typing-svg)
-
-</div>
-
----
-
 <div align="center">
+<h3><code>01</code> — ABOUT</h3>
 
-### `01` — ABOUT
-
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=520&height=30&lines=I+build.+I+explore.+I+improve.;No+fixed+path.+Just+curiosity.;Less+talking.+More+building." alt="typing" />
 </div>
-
-I'm **Jason**, also known as **Unc00lkid**.
-
-Interested in technology, software development, and the creative freedom of building things.
-
-I enjoy exploring new technologies, experimenting with ideas, and learning something new with every project.
-
-I don't follow a fixed path — I build, explore, and improve.
-
----
-
-<div align="center">
-
-### `02` — CONTACT
 
 <br/>
+
+<div align="center">
+<table>
+<tr>
+<td>
+
+```bash
+$ whoami
+jason — aka unc00lkid
+
+$ cat about.txt
+> into technology, software & the creative freedom of building things
+> exploring new tech, testing ideas, learning something with every project
+> no fixed path — build, explore, improve
+
+$ echo $STATUS
+independent · curious · shipping
+```
+
+</td>
+</tr>
+</table>
+</div>
+
+<br/>
+
+<div align="center">
+<h3><code>02</code> — CONTACT</h3>
 
 <a href="https://t.me/meitler">
-  <img src="https://cdn.simpleicons.org/telegram/FFFFFF" width="20" height="20" />
-  &nbsp; **TELEGRAM**
+  <img src="https://img.shields.io/badge/TELEGRAM-@meitler-0d0d0d?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1a1a1a" />
 </a>
-
-<br/><br/>
-
 <a href="https://github.com/Unc00lkid">
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="20" height="20" />
-  &nbsp; **GITHUB**
+  <img src="https://img.shields.io/badge/GITHUB-Unc00lkid-0d0d0d?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a1a" />
 </a>
 
 <br/><br/>
 
-<sub>OPEN TO CONNECTIONS & CONVERSATIONS</sub>
-
+<sub><code>OPEN TO CONNECTIONS & CONVERSATIONS</code></sub>
 </div>
 
----
+<br/>
 
 <div align="center">
-
-### `03` — TOOLKIT
-
+<h3><code>03</code> — TOOLKIT</h3>
 </div>
+
+<div align="center">
 
 **PROGRAMMING LANGUAGES**
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,html,css,js,lua,bash&theme=dark" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=python,html,css,js,lua,bash&theme=dark" /></p>
 
 **CODE EDITORS**
 
@@ -80,31 +80,27 @@ I don't follow a fixed path — I build, explore, and improve.
 <img src="https://cdn.simpleicons.org/fedora/FFFFFF" height="48" alt="Fedora" />
 </p>
 
----
-
-<div align="center">
-
-### `04` — GITHUB ACTIVITY
+</div>
 
 <br/>
 
+<div align="center">
+<h3><code>04</code> — GITHUB ACTIVITY</h3>
+
 <img src="https://github-readme-stats.vercel.app/api?username=Unc00lkid&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=999999&icon_color=ffffff&ring_color=ffffff" width="49%" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Unc00lkid&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=ffffff&text_color=999999" width="49%" />
-
 </div>
 
----
+<br/>
 
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=2&section=footer" width="100%" />
 
 <br/><br/>
 
-**LESS TALKING. MORE BUILDING.**
+<code>LESS TALKING. MORE BUILDING.</code>
 
 <br/>
 
 <sub>JASON / UNC00LKID · 2026</sub>
-
 </div>
