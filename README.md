@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0d0d0d&text=UNC00LKID&fontColor=ffffff&fontSize=70&fontAlignY=45&desc=INDEPENDENT%20DEVELOPER&descAlignY=68&descSize=14&stroke=ffffff&strokeWidth=1" width="100%" />
 
+<br/>
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1000&color=999999&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Exploring+the+world+of+Linux.;Turning+ideas+into+software.;Always+experimenting.)](https://git.io/typing-svg)
 
 </div>
@@ -26,20 +28,25 @@ I don't follow a fixed path — I build, explore, and improve.
 
 <div align="center">
 
-### `02` — FIND ME ELSEWHERE
+### `02` — CONTACT
 
 <br/>
 
 <a href="https://t.me/meitler">
-  <img src="https://img.shields.io/badge/TELEGRAM-0d0d0d?style=for-the-badge&logo=telegram&logoColor=ffffff" />
-</a>
-<a href="https://github.com/Unc00lkid">
-  <img src="https://img.shields.io/badge/GITHUB-0d0d0d?style=for-the-badge&logo=github&logoColor=ffffff" />
+  <img src="https://cdn.simpleicons.org/telegram/FFFFFF" width="20" height="20" />
+  &nbsp; **TELEGRAM**
 </a>
 
 <br/><br/>
 
-<sub>Feel free to reach out.</sub>
+<a href="https://github.com/Unc00lkid">
+  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="20" height="20" />
+  &nbsp; **GITHUB**
+</a>
+
+<br/><br/>
+
+<sub>OPEN TO CONNECTIONS & CONVERSATIONS</sub>
 
 </div>
 
@@ -60,13 +67,17 @@ I don't follow a fixed path — I build, explore, and improve.
 **CODE EDITORS**
 
 <p>
-<img src="https://skillicons.dev/icons?i=zed,neovim&theme=dark" />
+<img src="https://cdn.simpleicons.org/zedindustries/FFFFFF" height="48" alt="Zed" />
+&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=neovim&theme=dark" height="48" alt="Neovim" />
 </p>
 
 **OPERATING SYSTEMS**
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,arch,fedora&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,arch&theme=dark" />
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/fedora/FFFFFF" height="48" alt="Fedora" />
 </p>
 
 ---
@@ -88,9 +99,11 @@ I don't follow a fixed path — I build, explore, and improve.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=2&section=footer" width="100%" />
 
-<br/>
+<br/><br/>
 
 **LESS TALKING. MORE BUILDING.**
+
+<br/>
 
 <sub>JASON / UNC00LKID · 2026</sub>
 
