@@ -62,7 +62,7 @@ independent · curious · shipping
 
 **PROGRAMMING LANGUAGES**
 
-<p><img src="https://skillicons.dev/icons?i=python,html,css,js,lua,bash&theme=dark" alt="Python, HTML, CSS, JavaScript, Lua and Bash" /></p>
+<p><img src="https://skillicons.dev/icons?i=python,html,rust,js,lua,bash&theme=dark" alt="Python, HTML, Rust, JavaScript, Lua and Bash" /></p>
 
 **CODE EDITORS**
 
@@ -88,22 +88,19 @@ independent · curious · shipping
 <h3><code>04</code> — GITHUB ACTIVITY</h3>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards.dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cards.light.svg" />
-  <img src="./assets/cards.dark.svg" width="100%" alt="GitHub overview and language statistics for Unc00lkid" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity.dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity.light.svg" />
+  <img src="./assets/activity.dark.svg" width="480" alt="Activity overview: commits, pull requests, issues, code review" />
 </picture>
-</div>
 
 <br/>
 
-<div align="center">
-<h3><code>05</code> — CONTRIBUTION SNAKE</h3>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Unc00lkid/Unc00lkid/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Unc00lkid/Unc00lkid/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Unc00lkid/Unc00lkid/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
+<a href="https://github.com/Unc00lkid">
+  <img src="https://github-readme-stats.vercel.app/api?username=Unc00lkid&show_icons=true&theme=dark&bg_color=0d0d0d&border_color=2a2a2a&title_color=ffffff&icon_color=ffffff&text_color=c9c9c9&hide_border=false" height="165" alt="GitHub stats" />
+</a>
+<a href="https://github.com/Unc00lkid">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Unc00lkid&layout=compact&theme=dark&bg_color=0d0d0d&border_color=2a2a2a&title_color=ffffff&text_color=c9c9c9" height="165" alt="Top languages" />
+</a>
 </div>
 
 <br/>
